@@ -16,6 +16,18 @@ Versions
 
 
 ### PredatorPrey
+Predator-prey involves a grid world, in which multiple predators attempt to capture randomly
+moving prey. Agents have a 5 × 5 view and select one of five actions ∈ {Left, Right, Up, Down, Stop} at each time step.
+Prey move according to selecting a uniformly random action at each time step. We define the “catching” of a prey as when
+the prey is within the cardinal direction of at least one predator. Each agent’s observation includes its own coordinates, agent
+ID, and the coordinates of the prey relative to itself, if observed. The agents can separate roles even if the parameters of the
+neural networks are shared by agent ID. We test with two different grid worlds: (i) a 5 × 5 grid world with two predators
+and one prey, and (ii) a 7 × 7 grid world with four predators and two prey. We modify the general predator-prey, such that a
+positive reward is given only if multiple predators catch a prey simultaneously, requiring a higher degree of cooperation. The
+predators get a team reward of 1 if two or more catch a prey at the same time, but they are given negative reward −P, if only
+one predator catches the prey as shown in Figure 7. We experimented with three varying P vales, where P = 0.5, 1.0, 1.5.
+The terminating condition of this task is when a prey is caught with more than one predator. The prey that has been caught is
+regenerated at random positions whenever the task terminates, and the game proceeds over fixed 100 steps.
 
 
 Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
@@ -28,3 +40,19 @@ Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 |PredatorPrey5x5-v3||
 
 Same goes for ```PredatorPrey7x7```
+
+### Fetch __(pending)__
+The task tests if two agents can synchronize their behaviour, when picking up objects and
+returning them to a drop point. In the Fetch task both players start on the same side of the map
+and have pickup points on the opposite side. A player scores 3 points for the team for pick-up, and
+another 5 points for dropping off the item at the drop point near the starting position. Then the pickup
+is available to either player again. It is optimal for the agents to cycle such that when one player
+reaches the pickup point the other returns to base, to be ready to pick up again.
+
+### Checkers __(pending)__
+ The map contains apples and lemons. The first player is very sensitive and scores 10 for
+the team for an apple (green square) and −10 for a lemon (orange square). The second, less sensitive
+player scores 1 for the team for an apple and −1 for a lemon. There is a wall of lemons between the
+players and the apples. Apples and lemons disappear when collected, and the environment resets
+when all apples are eaten. It is important that the sensitive agent eats the apples while the less sensitive
+agent should leave them to its team mate but clear the way by eating obstructing lemons.
