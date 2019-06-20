@@ -56,3 +56,8 @@ player scores 1 for the team for an apple and −1 for a lemon. There is a wall 
 players and the apples. Apples and lemons disappear when collected, and the environment resets
 when all apples are eaten. It is important that the sensitive agent eats the apples while the less sensitive
 agent should leave them to its team mate but clear the way by eating obstructing lemons.
+
+### Traffic Junction ( Learning Multi agent communication with Backpropagation) (pending)
+
+### Combat Task ( Learning Multi Agent communication with Backpropagation) (pending)
+
