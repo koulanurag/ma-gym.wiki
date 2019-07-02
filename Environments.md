@@ -12,10 +12,12 @@ Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 
 Observation : ```Agent Coordinate + 3x3 mask around the agent +  Steps in env. ```
 
+Best Score: ```0```
+
 Versions:
 
 |Name|Description|
-|:----|:-----------|
+|:----|:-----------|:---|
 |Checkers-v0| Each agent receives only it's local observation|
 |Checkers-v1| Each agent receives local observation all other agents|
 
@@ -33,6 +35,8 @@ The episode ends when both agent has reached their home state or for a maximum o
 Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 
 Observation : ```Agent Coordinate + Steps in env.```
+
+Best Score: ```0```
 
 Reference Paper : [Value-Decomposition Networks For Cooperative Multi-Agent Learning ( Section 4.2)](https://arxiv.org/abs/1706.05296)
 
@@ -64,6 +68,9 @@ regenerated at random positions whenever the task terminates, and the game proce
 
 Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 
+
+Best Score: ```0```
+
 |Name|Description|
 |----|-----------|
 |PredatorPrey5x5-v0||
@@ -85,12 +92,15 @@ another 5 points for dropping off the item at the drop point near the starting p
 is available to either player again. It is optimal for the agents to cycle such that when one player
 reaches the pickup point the other returns to base, to be ready to pick up again.
 
+Best Score: ```0```
 
 ***
 
 ## Traffic Junction
 
 Reference: Learning Multi-Agent communication with Backpropagation
+
+Best Score: ```0```
 
 ***
 
