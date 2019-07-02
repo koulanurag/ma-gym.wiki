@@ -8,6 +8,6 @@
     * [TrafficJunction](https://github.com/koulanurag/ma-gym/wiki/Environments#TrafficJunction)
 3. [Usage](https://github.com/koulanurag/ma-gym/wiki/Usage)
     * [Basics](https://github.com/koulanurag/ma-gym/wiki/Usage#Basics)
-    * [Customizing an Env](https://github.com/koulanurag/ma-gym/wiki/Usage#Customize)
+    * [Customizing an Env](https://github.com/koulanurag/ma-gym/wiki/Usage##customizing-an-environment)
     * [Monitoring](https://github.com/koulanurag/ma-gym/wiki/Usage#Monitoring)
 4. [FAQ](https://github.com/koulanurag/ma-gym/wiki/FAQ)
