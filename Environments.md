@@ -94,6 +94,6 @@ Reference: Learning Multi-Agent communication with Backpropagation
 
 ***
 
-## Combat Task
+## Combat
 
 Reference: Learning Multi-Agent communication with Backpropagation
