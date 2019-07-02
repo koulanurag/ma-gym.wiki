@@ -1,3 +1,5 @@
+## Basics
+
 ```bash
 >>> import gym
 >>> import ma_gym
