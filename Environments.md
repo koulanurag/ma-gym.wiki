@@ -14,8 +14,8 @@ Versions:
 
 |Name|Description|
 |:----|:-----------|
-|Checkers-v0| Each agent receives only it's local position coordinates|
-|Checkers-v1| Each agent receives position coordinates of all other agents|
+|Checkers-v0| Each agent receives only it's local observation|
+|Checkers-v1| Each agent receives local observation all other agents|
 
 ## CrossOver
 It's a grid world environments having 2 agents (red and blue) where each agent wants to move their corresponding home location ( marked in boxes outlined in same colors).
@@ -25,11 +25,12 @@ The episode ends when both agent has reached their home state or for a maximum o
 Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 Observation : ```Agent Coordinate + Steps in env.```
 
-Versions
+Versions:
+
 |Name|Description|
 |----|-----------|
-|CrossOver-v0||
-|CrossOver-v1||
+|CrossOver-v0| Each agent receives only it's local position coordinates|
+|CrossOver-v1| Each agent receives position coordinates of all other agents|
 
 
 ## PredatorPrey
@@ -56,7 +57,7 @@ Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 |PredatorPrey5x5-v2||
 |PredatorPrey5x5-v3||
 
-Same goes for ```PredatorPrey7x7```
+Same applies for ```PredatorPrey7x7```
 
 ## Fetch __(pending)__
 The task tests if two agents can synchronize their behaviour, when picking up objects and
