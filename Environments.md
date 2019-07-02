@@ -31,6 +31,7 @@ The challenging part of the game is to pass through the narrow corridor through 
 The episode ends when both agent has reached their home state or for a maximum of 100 steps in environment.
 
 Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
+
 Observation : ```Agent Coordinate + Steps in env.```
 
 Reference Paper : [Value-Decomposition Networks For Cooperative Multi-Agent Learning ( Section 4.2)](https://arxiv.org/abs/1706.05296)
