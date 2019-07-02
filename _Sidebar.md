@@ -1,4 +1,4 @@
-# OpenAI Wiki
+# ma-gym Wiki
 
 * [Home](https://github.com/koulanurag/ma-gym/wiki/)
 * [Environments](https://github.com/openai/gym/wiki/Environments)
