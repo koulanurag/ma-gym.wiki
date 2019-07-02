@@ -1,4 +1,4 @@
-### CrossOver
+1. ### CrossOver
 It's a grid world environments having 2 agents (red and blue) where each agent wants to move their corresponding home location ( marked in boxes outlined in same colors).
 The challenging part of the game is to pass through the narrow corridor through which only one agent can pass at a time. They need to coordinate to not block he pathway for the other. A reward of +5 is given to each agent for reaching their home cell.
 The episode ends when both agent has reached their home state or for a maximum of 100 steps in environment.
@@ -13,7 +13,7 @@ Versions
 |CrossOver-v1||
 
 
-### PredatorPrey
+2. ### PredatorPrey
 Predator-prey involves a grid world, in which multiple predators attempt to capture randomly
 moving prey. Agents have a 5 × 5 view and select one of five actions ∈ {Left, Right, Up, Down, Stop} at each time step.
 Prey move according to selecting a uniformly random action at each time step. We define the “catching” of a prey as when
@@ -39,7 +39,7 @@ Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 
 Same goes for ```PredatorPrey7x7```
 
-### Fetch __(pending)__
+3. ### Fetch __(pending)__
 The task tests if two agents can synchronize their behaviour, when picking up objects and
 returning them to a drop point. In the Fetch task both players start on the same side of the map
 and have pickup points on the opposite side. A player scores 3 points for the team for pick-up, and
@@ -47,7 +47,7 @@ another 5 points for dropping off the item at the drop point near the starting p
 is available to either player again. It is optimal for the agents to cycle such that when one player
 reaches the pickup point the other returns to base, to be ready to pick up again.
 
-### Checkers __(pending)__
+4. ### Checkers __(pending)__
  The map contains apples and lemons. The first player is very sensitive and scores 10 for
 the team for an apple (green square) and −10 for a lemon (orange square). The second, less sensitive
 player scores 1 for the team for an apple and −1 for a lemon. There is a wall of lemons between the
@@ -55,7 +55,11 @@ players and the apples. Apples and lemons disappear when collected, and the envi
 when all apples are eaten. It is important that the sensitive agent eats the apples while the less sensitive
 agent should leave them to its team mate but clear the way by eating obstructing lemons.
 
-### Traffic Junction ( Learning Multi agent communication with Backpropagation) (pending)
+5. ### Traffic Junction
 
-### Combat Task ( Learning Multi Agent communication with Backpropagation) (pending)
+Reference: Learning Multi-Agent communication with Backpropagation
+
+6. ### Combat Task
+
+Reference: Learning Multi-Agent communication with Backpropagation
 
