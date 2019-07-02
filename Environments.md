@@ -6,7 +6,7 @@ players and the apples. Apples and lemons disappear when collected, and the envi
 when all apples are eaten. It is important that the sensitive agent eats the apples while the less sensitive
 agent should leave them to its team mate but clear the way by eating obstructing lemons.
 
-Reference Paper : Value-Decomposition Networks For Cooperative Multi-Agent Learning ( Section 4.2)
+Reference Paper : [Value-Decomposition Networks For Cooperative Multi-Agent Learning ( Section 4.2)](https://arxiv.org/abs/1706.05296)
 
 Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 
