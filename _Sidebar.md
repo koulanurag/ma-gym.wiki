@@ -1,5 +1,7 @@
 1. [Home](https://github.com/koulanurag/ma-gym/wiki/)
 2. [Environments](https://github.com/koulanurag/ma_gym/wiki/Environments)
-    * [CartPole-v0](https://github.com/koulanurag/gym/wiki/CartPole-v0)
+    * [CartPole-v0](https://github.com/koulanurag/ma_gym/wiki/Checkers)
+    * [CartPole-v0](https://github.com/koulanurag/ma_gym/wiki/PredatorPrey)
+    * [CartPole-v0](https://github.com/koulanurag/ma_gym/wiki/Fetch)
 3. [FAQ](https://github.com/koulanurag/ma-gym/wiki/FAQ)
 4. [Usage](https://github.com/koulanurag/ma-gym/wiki/Usage)
