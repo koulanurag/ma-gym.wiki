@@ -28,12 +28,14 @@
 
 
 ## Customizing an environment
+```python
 gym.envs.register(
     id='CrossOver-v0',
     entry_point='gym.envs.classic_control:MountainCarEnv',
     max_episode_steps=250,      # MountainCar-v0 uses 200
     reward_threshold=-110.0,
 )
+```
 env = gym.make('MountainCarMyEasyVersion-v0')
 
 ## Monitoring
