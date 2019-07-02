@@ -1,10 +1,12 @@
-## Checkers
-The map contains apples and lemons. The first player is very sensitive and scores 10 for
-the team for an apple (green square) and −10 for a lemon (orange square). The second, less sensitive
+### Checkers
+The map contains apples and lemons. The first player (red) is very sensitive and scores 5 for
+the team for an apple (green square) and −5 for a lemon (yellow square). The second (blue), less sensitive
 player scores 1 for the team for an apple and −1 for a lemon. There is a wall of lemons between the
 players and the apples. Apples and lemons disappear when collected, and the environment resets
 when all apples are eaten. It is important that the sensitive agent eats the apples while the less sensitive
 agent should leave them to its team mate but clear the way by eating obstructing lemons.
+
+Reference Paper : Value-Decomposition Networks For Cooperative Multi-Agent Learning ( Section 4.2)
 
 Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 
@@ -19,7 +21,11 @@ Versions:
 
 ![Checkers](https://github.com/koulanurag/ma-gym/blob/master/static/gif/Checkers.gif)
 
-## CrossOver
+
+***
+
+
+### CrossOver
 It's a grid world environments having 2 agents (red and blue) where each agent wants to move their corresponding home location ( marked in boxes outlined in same colors).
 The challenging part of the game is to pass through the narrow corridor through which only one agent can pass at a time. They need to coordinate to not block he pathway for the other. A reward of +5 is given to each agent for reaching their home cell.
 The episode ends when both agent has reached their home state or for a maximum of 100 steps in environment.
@@ -35,6 +41,8 @@ Versions:
 |CrossOver-v1| Each agent receives position coordinates of all other agents|
 
 ![CrossOver](https://github.com/koulanurag/ma-gym/blob/master/static/gif/CrossOver.gif)
+
+***
 
 ## PredatorPrey
 Predator-prey involves a grid world, in which multiple predators attempt to capture randomly
@@ -64,7 +72,9 @@ Same applies for ```PredatorPrey7x7```
 
 ![PredatorPrey5x5-v0](https://github.com/koulanurag/ma-gym/blob/master/static/gif/PredatorPrey5x5.gif)
 
-## Fetch __(pending)__
+***
+
+### Fetch
 The task tests if two agents can synchronize their behaviour, when picking up objects and
 returning them to a drop point. In the Fetch task both players start on the same side of the map
 and have pickup points on the opposite side. A player scores 3 points for the team for pick-up, and
@@ -73,9 +83,13 @@ is available to either player again. It is optimal for the agents to cycle such 
 reaches the pickup point the other returns to base, to be ready to pick up again.
 
 
+***
+
 ## Traffic Junction
 
 Reference: Learning Multi-Agent communication with Backpropagation
+
+***
 
 ## Combat Task
 
