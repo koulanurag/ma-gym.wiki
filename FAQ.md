@@ -8,7 +8,7 @@
 
 |Why do we have a list of terminals?|
 |:---|
-|In some cases, some agents may die before others which means actions performed on these agents wouldn't have any effect on the environment. However, you can still control the remaining agents. An episode is considered to be terminated when all agents die.|
+|In some cases, some agents may die before others which means actions performed on these agents wouldn't have any effect on the environment. However, you can still control the remaining agents. An episode is considered to be terminated when all agents die. One may be able to exploit this early death of some agents into their agent learning process.|
 
 |Why do we have a list of observations?|
 |:---|
