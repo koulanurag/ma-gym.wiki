@@ -1,12 +1,31 @@
+## Checkers
+The map contains apples and lemons. The first player is very sensitive and scores 10 for
+the team for an apple (green square) and −10 for a lemon (orange square). The second, less sensitive
+player scores 1 for the team for an apple and −1 for a lemon. There is a wall of lemons between the
+players and the apples. Apples and lemons disappear when collected, and the environment resets
+when all apples are eaten. It is important that the sensitive agent eats the apples while the less sensitive
+agent should leave them to its team mate but clear the way by eating obstructing lemons.
+
+Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
+
+Observation : ```Agent Coordinate + 3x3 mask around the agent +  Steps in env. ```
+
+Versions:
+
+|Name|Description|
+|:----|:-----------|
+|Checkers-v0| Each agent receives only it's local position coordinates|
+|Checkers-v1| Each agent receives position coordinates of all other agents|
+
 ## CrossOver
 It's a grid world environments having 2 agents (red and blue) where each agent wants to move their corresponding home location ( marked in boxes outlined in same colors).
 The challenging part of the game is to pass through the narrow corridor through which only one agent can pass at a time. They need to coordinate to not block he pathway for the other. A reward of +5 is given to each agent for reaching their home cell.
 The episode ends when both agent has reached their home state or for a maximum of 100 steps in environment.
 
 Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
+Observation : ```Agent Coordinate + Steps in env.```
 
 Versions
-
 |Name|Description|
 |----|-----------|
 |CrossOver-v0||
@@ -47,13 +66,6 @@ another 5 points for dropping off the item at the drop point near the starting p
 is available to either player again. It is optimal for the agents to cycle such that when one player
 reaches the pickup point the other returns to base, to be ready to pick up again.
 
-## Checkers
- The map contains apples and lemons. The first player is very sensitive and scores 10 for
-the team for an apple (green square) and −10 for a lemon (orange square). The second, less sensitive
-player scores 1 for the team for an apple and −1 for a lemon. There is a wall of lemons between the
-players and the apples. Apples and lemons disappear when collected, and the environment resets
-when all apples are eaten. It is important that the sensitive agent eats the apples while the less sensitive
-agent should leave them to its team mate but clear the way by eating obstructing lemons.
 
 ## Traffic Junction
 
