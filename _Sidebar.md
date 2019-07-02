@@ -9,5 +9,5 @@
 3. [Usage](https://github.com/koulanurag/ma-gym/wiki/Usage)
     * [Basics](https://github.com/koulanurag/ma-gym/wiki/Usage#Basics)
     * [Customizing an Env](https://github.com/koulanurag/ma-gym/wiki/Usage##customizing-an-environment)
-    * [Monitoring](https://github.com/koulanurag/ma-gym/wiki/Usage#Monitoring)
+    * [Monitoring](https://github.com/koulanurag/ma-gym/wiki/Usage#monitoring)
 4. [FAQ](https://github.com/koulanurag/ma-gym/wiki/FAQ)
