@@ -23,3 +23,9 @@
 >>> episode_terminate = all(done_n)  # episode terminates when all agent die
 >>> team_reward = sum(reward_n)  # team reward is simply sum of all local reward
 ```
+
+
+## Customizing an environment
+
+
+## Monitoring
