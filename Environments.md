@@ -17,6 +17,8 @@ Versions:
 |Checkers-v0| Each agent receives only it's local observation|
 |Checkers-v1| Each agent receives local observation all other agents|
 
+![Checkers](https://github.com/koulanurag/ma-gym/blob/master/static/gif/Checkers.gif)
+
 ## CrossOver
 It's a grid world environments having 2 agents (red and blue) where each agent wants to move their corresponding home location ( marked in boxes outlined in same colors).
 The challenging part of the game is to pass through the narrow corridor through which only one agent can pass at a time. They need to coordinate to not block he pathway for the other. A reward of +5 is given to each agent for reaching their home cell.
@@ -32,6 +34,7 @@ Versions:
 |CrossOver-v0| Each agent receives only it's local position coordinates|
 |CrossOver-v1| Each agent receives position coordinates of all other agents|
 
+![CrossOver](https://github.com/koulanurag/ma-gym/blob/master/static/gif/CrossOver.gif)
 
 ## PredatorPrey
 Predator-prey involves a grid world, in which multiple predators attempt to capture randomly
@@ -58,6 +61,8 @@ Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 |PredatorPrey5x5-v3||
 
 Same applies for ```PredatorPrey7x7```
+
+![PredatorPrey5x5-v0](https://github.com/koulanurag/ma-gym/blob/master/static/gif/PredatorPrey5x5.gif)
 
 ## Fetch __(pending)__
 The task tests if two agents can synchronize their behaviour, when picking up objects and
