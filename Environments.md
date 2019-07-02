@@ -17,7 +17,7 @@ Best Score: ```0```
 Versions:
 
 |Name|Description|
-|:----|:-----------|:---|
+|:----|:-----------|
 |Checkers-v0| Each agent receives only it's local observation|
 |Checkers-v1| Each agent receives local observation all other agents|
 
