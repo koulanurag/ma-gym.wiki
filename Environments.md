@@ -96,7 +96,7 @@ Best Score: ```0```
 
 ***
 
-## Traffic Junction
+## TrafficJunction
 This consists of a 4-way junction on a 14 × 14 grid. At each time step, new cars enter the grid with probability `p_arrive` from each of the four directions. However, the total number of cars at any given time is limited to `Nmax = 10`. Each car occupies a single cell at any given time and is randomly assigned to one of three possible routes (keeping to the right-hand side of the road). At every time step, a car has two possible actions: gas which advances it by one cell on its route or brake to stay at its current location. A car will be removed once it reaches its destination at the edge of the grid.
 
 Two cars collide if their locations overlap. A collision incurs a reward `rcoll = −10`, but does not affect the simulation in any other way. To discourage a traffic jam, each car gets reward of `τrtime = −0.01τ` at every time step, where `τ` is the number time steps passed since the car arrived. Therefore, the total reward at time t is .
