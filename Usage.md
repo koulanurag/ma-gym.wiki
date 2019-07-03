@@ -6,10 +6,6 @@ _Let's begin by importing the basic packages_
 
 ```python
 import gym
-```
-
-
-```python
 import ma_gym 
 ```
 
@@ -58,7 +54,7 @@ env.action_space.sample()
 
 
 
-    [4, 1]
+    [0, 2]
 
 
 
@@ -119,7 +115,7 @@ Also, team reward is simply sum of all local rewards
 team_reward = sum(reward_n)
 ```
 
-## 2. Customizing an environment
+## Customizing an environment
 
 
 ```python
