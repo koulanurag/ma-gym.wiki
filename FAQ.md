@@ -1,6 +1,6 @@
 |Why ma-gym?|
 |:---|
-|It was created from the need to have simple set of multi agent environments which could be easily accessed from other projects much like gym. These environments could be used to core learning challenges in multi agent settings.|
+|It was created from the need to have simple set of multi agent environments which could be easily accessed from other projects much like gym. These environments could be used to understand core learning challenges in multi agent settings.|
 
 |Why do we have a list of action spaces?|
 |:---|
