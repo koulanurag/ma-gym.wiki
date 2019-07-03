@@ -1,5 +1,5 @@
 
-## 1. Basics
+## Basics
 
 _Let's begin by importing the basic packages_
 
@@ -138,7 +138,7 @@ env = gym.make('MyCrossOver-v0')
 
 For more usage details , refer to : https://github.com/koulanurag/ma-gym/blob/master/ma_gym/__init__.py
 
-## 3. Monitoring
+## Monitoring
 
 Let's begin by importing. Please note that following Monitor package is different from the regular gym package.
 
