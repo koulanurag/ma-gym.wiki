@@ -96,6 +96,14 @@ Best Score: ```0```
 
 ***
 
+## PongDuel
+Two Player Pong game.
+Action Space: ``` 0: Noop, 1: Up, 2: Down ```
+Observation : ```Agent Coordinate + Ball location ( head and tail)```
+
+Best Score: ```0```
+
+***
 ## TrafficJunction
 This consists of a 4-way junction on a 14 × 14 grid. At each time step, new cars enter the grid with probability `p_arrive` from each of the four directions. However, the total number of cars at any given time is limited to `Nmax = 10`. Each car occupies a single cell at any given time and is randomly assigned to one of three possible routes (keeping to the right-hand side of the road). At every time step, a car has two possible actions: gas which advances it by one cell on its route or brake to stay at its current location. A car will be removed once it reaches its destination at the edge of the grid.
 
