@@ -105,7 +105,7 @@ For more usage details , refer to : https://github.com/koulanurag/ma-gym/blob/ma
 
 ## Monitoring
 
-Let's begin by importing. Please note that following Monitor package is different from the regular gym package.
+_Please note that the following Monitor package is imported from ```ma_gym``` package_
 
 
 ```python
