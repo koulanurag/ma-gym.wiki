@@ -98,10 +98,13 @@ Best Score: ```0```
 
 ## PongDuel
 Two Player Pong game.
+
 Action Space: ``` 0: Noop, 1: Up, 2: Down ```
 Observation : ```Agent Coordinate + Ball location ( head and tail)```
 
 Best Score: ```0```
+
+![PongDuel](https://github.com/koulanurag/ma-gym/blob/master/static/gif/PongDuel.gif)
 
 ***
 ## TrafficJunction
