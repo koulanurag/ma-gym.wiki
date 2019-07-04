@@ -5,6 +5,7 @@
     * [CrossOver](https://github.com/koulanurag/ma-gym/wiki/Environments#CrossOver)
     * [Fetch](https://github.com/koulanurag/ma-gym/wiki/Environments#Fetch)
     * [PredatorPrey](https://github.com/koulanurag/ma-gym/wiki/Environments#PredatorPrey)
+    * [PongDuel](https://github.com/koulanurag/ma-gym/wiki/Environments#PongDuel)
     * [TrafficJunction](https://github.com/koulanurag/ma-gym/wiki/Environments#TrafficJunction)
 3. [Usage](https://github.com/koulanurag/ma-gym/wiki/Usage)
     * [Basics](https://github.com/koulanurag/ma-gym/wiki/Usage#Basics)
