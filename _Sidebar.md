@@ -2,7 +2,7 @@
 2. [Environments](https://github.com/koulanurag/ma-gym/wiki/Environments)
     * [Checkers](https://github.com/koulanurag/ma-gym/wiki/Environments#Checkers)
     * [Combat](https://github.com/koulanurag/ma-gym/wiki/Environments#Combat)
-    * [CrossOver](https://github.com/koulanurag/ma-gym/wiki/Environments#CrossOver)
+    * [Switch](https://github.com/koulanurag/ma-gym/wiki/Environments#Switch)
     * [Fetch](https://github.com/koulanurag/ma-gym/wiki/Environments#Fetch)
     * [PredatorPrey](https://github.com/koulanurag/ma-gym/wiki/Environments#PredatorPrey)
     * [PongDuel](https://github.com/koulanurag/ma-gym/wiki/Environments#PongDuel)
