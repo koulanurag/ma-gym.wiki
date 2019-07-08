@@ -118,6 +118,8 @@ health points of the enemy team, which encourages it to attack enemy bots.
 
 Reference : [Learning Multiagent Communication with Backpropagation](https://papers.nips.cc/paper/6398-learning-multiagent-communication-with-backpropagation.pdf)
 
+![Combat-v0](https://github.com/koulanurag/ma-gym/blob/master/static/gif/Combat-v0.gif)
+
 ## PongDuel
 Two Player Pong game.
 
