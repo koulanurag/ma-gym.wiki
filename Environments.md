@@ -10,9 +10,9 @@ Reference Paper : [Value-Decomposition Networks For Cooperative Multi-Agent Lear
 
 Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 
-Observation : ```Agent Coordinate + 3x3 mask around the agent +  Steps in env. ```
+Agent Observation : ```Agent Coordinate + 3x3 mask around the agent +  Steps in env. ```
 
-Best Score: ```0```
+Best Score: ```NA```
 
 Versions:
 
@@ -21,14 +21,14 @@ Versions:
 |Checkers-v0| Each agent receives only it's local observation|
 |Checkers-v1| Each agent receives local observation all other agents|
 
-![Checkers](https://github.com/koulanurag/ma-gym/blob/master/static/gif/Checkers.gif)
+![Checkers](https://github.com/koulanurag/ma-gym/blob/master/static/gif/Checkers-v0.gif)
 
 
 ***
 
 
 ### Switch
-It's a grid world environment having n agents where each agent wants to move their corresponding home location ( marked in boxes outlined in same colors).
+It's a grid world environment having ```n agents``` where each agent wants to move their corresponding home location ( marked in boxes outlined in same colors).
 The challenging part of the game is to pass through the narrow corridor through which only one agent can pass at a time. They need to coordinate to not block the pathway for the other. A reward of +5 is given to each agent for reaching their home cell.
 The episode ends when both agent has reached their home state or for a maximum of 100 steps in environment.
 
@@ -36,7 +36,7 @@ Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 
 Agent Observation : ```Agent Coordinate + Steps in env.```
 
-Best Score: ```0```
+Best Score: ```NA```
 
 Reference Paper : [Value-Decomposition Networks For Cooperative Multi-Agent Learning ( Section 4.2)](https://arxiv.org/abs/1706.05296)
 
@@ -44,10 +44,15 @@ Versions:
 
 |Name|Description|
 |----|-----------|
-|CrossOver-v0| Each agent receives only it's local position coordinates|
-|CrossOver-v1| Each agent receives position coordinates of all other agents|
+|Switch2-v0| Each agent receives only it's local position coordinates|
+|Switch2-v1| Each agent receives position coordinates of all other agents|
 
-![CrossOver](https://github.com/koulanurag/ma-gym/blob/master/static/gif/CrossOver.gif)
+Similar variants are available for ```Switch4```
+
+|Switch2-v0|Switch4-v0|
+|:---:|:---:|
+|![Switch2](https://github.com/koulanurag/ma-gym/blob/master/static/gif/Switch2-v0.gif)|![Switch2](https://github.com/koulanurag/ma-gym/blob/master/static/gif/Switch4-v0.gif)|
+
 
 ***
 
@@ -68,8 +73,7 @@ regenerated at random positions whenever the task terminates, and the game proce
 
 Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
 
-
-Best Score: ```0```
+Best Score: ```NA```
 
 |Name|Description|
 |----|-----------|
@@ -78,11 +82,52 @@ Best Score: ```0```
 |PredatorPrey5x5-v2||
 |PredatorPrey5x5-v3||
 
-Same applies for ```PredatorPrey7x7```
+Similar variants are available for ```PredatorPrey7x7```
 
-![PredatorPrey5x5-v0](https://github.com/koulanurag/ma-gym/blob/master/static/gif/PredatorPrey5x5.gif)
+|PredatorPrey5x5-v0|PredatorPrey7x7-v0|
+|:---:|:---:|
+|![PredatorPrey5x5-v0](https://github.com/koulanurag/ma-gym/blob/master/static/gif/PredatorPrey5x5-v0.gif)|![PredatorPrey5x5-v0](https://github.com/koulanurag/ma-gym/blob/master/static/gif/PredatorPrey7x7-v0.gif)|
+
 
 ***
+
+
+## Combat
+
+We simulate a simple battle involving two opposing teams in a 15×15 grid as shown in Fig. 2(middle).
+Each team consists of m = 5 agents and their initial positions are sampled uniformly in a 5 × 5
+square around the team center, which is picked uniformly in the grid. At each time step, an agent can
+perform one of the following actions: move one cell in one of four directions; attack another agent
+by specifying its ID j (there are m attack actions, each corresponding to one enemy agent); or do
+nothing. If agent A attacks agent B, then B’s health point will be reduced by 1, but only if B is inside
+the firing range of A (its surrounding 3 × 3 area). Agents need one time step of cooling down after
+an attack, during which they cannot attack. All agents start with 3 health points, and die when their
+health reaches 0. A team will win if all agents in the other team die. The simulation ends when one
+team wins, or neither of teams win within 40 time steps (a draw).
+
+The model controls one team during training, and the other team consist of bots that follow a hardcoded policy.
+The bot policy is to attack the nearest enemy agent if it is within its firing range. If not,
+it approaches the nearest visible enemy agent within visual range. An agent is visible to all bots if it
+is inside the visual range of any individual bot. This shared vision gives an advantage to the bot team.
+
+When input to a model, each agent is represented by a set of one-hot binary vectors {i, t, l, h, c}
+encoding its unique ID, team ID, location, health points and cooldown. A model controlling an agent
+also sees other agents in its visual range (3 × 3 surrounding area). The model gets reward of -1 if the
+team loses or draws at the end of the game. In addition, it also get reward of −0.1 times the total
+health points of the enemy team, which encourages it to attack enemy bots.
+
+Reference : [Learning Multiagent Communication with Backpropagation](https://papers.nips.cc/paper/6398-learning-multiagent-communication-with-backpropagation.pdf)
+
+## PongDuel
+Two Player Pong game.
+
+Action Space: ``` 0: Noop, 1: Up, 2: Down ```
+Agent Observation : ```Agent Coordinate + Ball location ( head and tail)```
+
+Best Score: ```NA```
+
+![PongDuel](https://github.com/koulanurag/ma-gym/blob/master/static/gif/PongDuel-v0.gif)
+
 
 ### Fetch
 The task tests if two agents can synchronize their behaviour, when picking up objects and
@@ -92,19 +137,10 @@ another 5 points for dropping off the item at the drop point near the starting p
 is available to either player again. It is optimal for the agents to cycle such that when one player
 reaches the pickup point the other returns to base, to be ready to pick up again.
 
-Best Score: ```0```
+Best Score: ```NA```
 
 ***
 
-## PongDuel
-Two Player Pong game.
-
-Action Space: ``` 0: Noop, 1: Up, 2: Down ```
-Observation : ```Agent Coordinate + Ball location ( head and tail)```
-
-Best Score: ```0```
-
-![PongDuel](https://github.com/koulanurag/ma-gym/blob/master/static/gif/PongDuel.gif)
 
 ***
 ## TrafficJunction
@@ -115,14 +151,6 @@ Each car is represented by one-hot binary vector set {n, l, r}, that encodes its
 
 Reference : [Learning Multiagent Communication with Backpropagation](https://papers.nips.cc/paper/6398-learning-multiagent-communication-with-backpropagation.pdf)
 
-Best Score: ```0```
+Best Score: ```NA```
 
 ***
-
-## Combat
-
-We simulate a simple battle involving two opposing teams in a 15×15 grid as shown in Fig. 2(middle). Each team consists of m = 5 agents and their initial positions are sampled uniformly in a 5 × 5 square around the team center, which is picked uniformly in the grid. At each time step, an agent can perform one of the following actions: move one cell in one of four directions; attack another agent by specifying its ID j (there are m attack actions, each corresponding to one enemy agent); or do nothing. If agent A attacks agent B, then B’s health point will be reduced by 1, but only if B is inside the firing range of A (it's surrounding 3 × 3 areas). Agents need one time step of cooling down after an attack, during which they cannot attack. All agents start with 3 health points, and die when their health reaches 0. A team will win if all agents in the other team die. The simulation ends when one team wins, or neither of teams win within 40 time steps (a draw).
-
-The model controls one team during training, and the other team consist of bots that follow a hardcoded policy. The bot policy is to attack the nearest enemy agent if it is within its firing range. If not, it approaches the nearest visible enemy agent within visual range. An agent is visible to all bots if it is inside the visual range of any individual bot. This shared vision gives an advantage to the bot team. When input to a model, each agent is represented by a set of one-hot binary vectors {i, t, l, h, c} encoding its unique ID, team ID, location, health points and cooldown. A model controlling an agent also sees other agents in its visual range (3 × 3 surrounding area). The model gets reward of -1 if the team loses or draws at the end of the game. In addition, it also get reward of −0.1 times the total health points of the enemy team, which encourages it to attack enemy bots.
-
-Reference : [Learning Multiagent Communication with Backpropagation](https://papers.nips.cc/paper/6398-learning-multiagent-communication-with-backpropagation.pdf)
