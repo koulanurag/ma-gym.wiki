@@ -93,7 +93,8 @@ import gym
 gym.envs.register(
     id='MySwitch2-v0',
     entry_point='gym.envs.classic_control:MountainCarEnv',
-kwargs={'n_agents': 2, 'full_observable': False, 'step_cost': -0.2} # It has a step cost of -0.2 now
+    kwargs={'n_agents': 2, 'full_observable': False, 'step_cost': -0.2} 
+    # It has a step cost of -0.2 now
 )
 ```
 
@@ -102,7 +103,7 @@ kwargs={'n_agents': 2, 'full_observable': False, 'step_cost': -0.2} # It has a s
 env = gym.make('MySwitch2-v0')
 ```
 
-For more usage details , refer to : ![https://github.com/koulanurag/ma-gym/blob/master/ma_gym/__init__.py](https://github.com/koulanurag/ma-gym/blob/master/ma_gym/__init__.py)
+For more usage details , refer to : [https://github.com/koulanurag/ma-gym/blob/master/ma_gym/__init__.py](https://github.com/koulanurag/ma-gym/blob/master/ma_gym/__init__.py)
 
 ## Monitoring
 
