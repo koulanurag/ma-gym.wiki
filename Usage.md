@@ -13,7 +13,7 @@ We have registered all the new multi agent environments
 
 
 ```python
->>> env = gym.make('CrossOver-v0')
+>>> env = gym.make('Switch-v0')
 ```
 
 _How many agents does this environment has?_
@@ -43,7 +43,7 @@ Following samples an action for each agent ( much like open-ai gym)
 
 ```python
 >>> env.reset()
->>> [[1.0, 0.375, 0.0], [1.0, 0.75, 0.0]]
+>>> [[0.3333333333333333, 0.2857142857142857],[0.3333333333333333, 0.8571428571428571]]
 ```
 
 Let's step into the environment with a random action
@@ -56,7 +56,7 @@ Let's step into the environment with a random action
 
 ```python
 >>> obs_n
->>> [[1.0, 0.375, 0.01], [1.0, 0.75, 0.01]]
+>>> [[0.6666666666666666, 0.2857142857142857], [0.3333333333333333, 1.0]]
 ```
 
 
@@ -64,7 +64,7 @@ Let's step into the environment with a random action
 
 ```python
 >>> reward_n
->>> [0, 0]
+>>> [-0.1, -0.1]
 
 ```
 
@@ -88,20 +88,21 @@ Also, team reward is simply sum of all local rewards
 
 
 ```python
+import gym
+
 gym.envs.register(
-    id='MyCrossOver-v0',
+    id='MySwitch2-v0',
     entry_point='gym.envs.classic_control:MountainCarEnv',
-    max_episode_steps=250,      # MountainCar-v0 uses 200
-    reward_threshold=-110.0,
+kwargs={'n_agents': 2, 'full_observable': False, 'step_cost': -0.2} # It has a step cost of -0.2 now
 )
 ```
 
 
 ```python
-env = gym.make('MyCrossOver-v0')
+env = gym.make('MySwitch2-v0')
 ```
 
-For more usage details , refer to : https://github.com/koulanurag/ma-gym/blob/master/ma_gym/__init__.py
+For more usage details , refer to : ![https://github.com/koulanurag/ma-gym/blob/master/ma_gym/__init__.py](https://github.com/koulanurag/ma-gym/blob/master/ma_gym/__init__.py)
 
 ## Monitoring
 
@@ -109,13 +110,13 @@ Please note that the following Monitor package is imported from ```ma_gym```
 
 
 ```python
-from ma_gym.wrappers import Monitor
+>>> from ma_gym.wrappers import Monitor
 ```
 
 
 ```python
-env = gym.make('CrossOver-v0')
-env = Monitor(env, directory='recordings', force=True)
+>>> env = gym.make('Switch2-v0')
+>>> env = Monitor(env, directory='recordings', force=True)
 ```
 
 This helps in saving video files in the `recordings` folder
