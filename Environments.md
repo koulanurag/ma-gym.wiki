@@ -17,26 +17,19 @@ The map contains apples and lemons. The first player (red) is very sensitive and
 <img src="https://github.com/koulanurag/ma-gym/blob/master/static/gif/Checkers-v0.gif"/>
 </p>
 
-
-
-
 ***
-
 
 ### Switch
 It's a grid world environment having ```n agents``` where each agent wants to move their corresponding home location ( marked in boxes outlined in same colors).
 The challenging part of the game is to pass through the narrow corridor through which only one agent can pass at a time. They need to coordinate to not block the pathway for the other. A reward of +5 is given to each agent for reaching their home cell.
-The episode ends when both agent has reached their home state or for a maximum of 100 steps in environment.
+The episode ends when both agents has reached their home state or for a maximum of 100 steps in environment.
 
-Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
+* Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
+* Agent Observation : ```Agent Coordinate + Steps in env.```
+* Best Score: ```NA```
+* Reference Paper : [Value-Decomposition Networks For Cooperative Multi-Agent Learning ( Section 4.2)](https://arxiv.org/abs/1706.05296)
 
-Agent Observation : ```Agent Coordinate + Steps in env.```
-
-Best Score: ```NA```
-
-Reference Paper : [Value-Decomposition Networks For Cooperative Multi-Agent Learning ( Section 4.2)](https://arxiv.org/abs/1706.05296)
-
-Versions:
+`Versions:`
 
 |Name|Description|
 |----|-----------|
@@ -45,9 +38,19 @@ Versions:
 
 Similar variants are available for ```Switch4```
 
-|Switch2-v0|Switch4-v0|
-|:---:|:---:|
-|![Switch2](https://github.com/koulanurag/ma-gym/blob/master/static/gif/Switch2-v0.gif)|![Switch2](https://github.com/koulanurag/ma-gym/blob/master/static/gif/Switch4-v0.gif)|
+<div align="center">
+<table>
+<tr>
+    <th>Switch2-v0 </th>
+    <th>Switch4-v0 </th>
+</tr>
+<tr>
+    <td><img src="https://github.com/koulanurag/ma-gym/blob/master/static/gif/Switch2-v0.gif"/></td>
+    <td><img src="https://github.com/koulanurag/ma-gym/blob/master/static/gif/Switch4-v0.gif"/></td>
+</tr>
+</table>
+
+</div>
 
 
 ***
@@ -114,7 +117,9 @@ health points of the enemy team, which encourages it to attack enemy bots.
 
 Reference : [Learning Multiagent Communication with Backpropagation](https://papers.nips.cc/paper/6398-learning-multiagent-communication-with-backpropagation.pdf)
 
-![Combat-v0](https://github.com/koulanurag/ma-gym/blob/master/static/gif/Combat-v0.gif)
+<p align="center">
+<img src="https://github.com/koulanurag/ma-gym/blob/master/static/gif/Combat-v0.gif"/>
+</p>
 
 ## PongDuel
 Two Player Pong game.
@@ -124,7 +129,11 @@ Agent Observation : ```Agent Coordinate + Ball location ( head and tail)```
 
 Best Score: ```NA```
 
-![PongDuel](https://github.com/koulanurag/ma-gym/blob/master/static/gif/PongDuel-v0.gif)
+
+<p align="center">
+<img src="https://github.com/koulanurag/ma-gym/blob/master/static/gif/PongDuel-v0.gif"/>
+</p>
+
 
 ***
 
@@ -146,8 +155,7 @@ This consists of a 4-way junction on a 14 × 14 grid. At each time step, new car
 Two cars collide if their locations overlap. A collision incurs a reward `rcoll = −10`, but does not affect the simulation in any other way. To discourage a traffic jam, each car gets reward of `τrtime = −0.01τ` at every time step, where `τ` is the number time steps passed since the car arrived. Therefore, the total reward at time t is .
 Each car is represented by one-hot binary vector set {n, l, r}, that encodes its unique ID, current location and assigned route number respectively. Each agent controlling a car can only observe other cars in its vision range (a surrounding 3 × 3 neighborhood), but it can communicate to all other cars. The state vector s_j for each agent is thus a concatenation of all these vectors, having dimension 32 × |n| × |l| × |r|.
 
-Reference : [Learning Multiagent Communication with Backpropagation](https://papers.nips.cc/paper/6398-learning-multiagent-communication-with-backpropagation.pdf)
-
-Best Score: ```NA```
+* Reference : [Learning Multiagent Communication with Backpropagation](https://papers.nips.cc/paper/6398-learning-multiagent-communication-with-backpropagation.pdf)
+* Best Score: ```NA```
 
 ***
