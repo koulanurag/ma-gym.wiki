@@ -117,7 +117,18 @@ Please note that the following Monitor package is imported from ```ma_gym```
 
 ```python
 >>> env = gym.make('Switch2-v0')
->>> env = Monitor(env, directory='recordings', force=True)
+>>> env = Monitor(env, directory='recordings')
+```
+This helps in saving video files in the `recordings` folder
+
+```Tip:```
+
+Save video of every episode:
+```python
+>>> env = Monitor(env, directory='recordings',video_callable=lambda episode_id: True)
 ```
 
-This helps in saving video files in the `recordings` folder
+Save video of every _10th_ episode
+```python
+>>> env = Monitor(env, directory='recordings',video_callable=lambda episode_id: episode_id%10==0)
+```
