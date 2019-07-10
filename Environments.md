@@ -124,10 +124,9 @@ Reference : [Learning Multiagent Communication with Backpropagation](https://pap
 ## PongDuel
 Two Player Pong game.
 
-Action Space: ``` 0: Noop, 1: Up, 2: Down ```
-Agent Observation : ```Agent Coordinate + Ball location ( head and tail)```
-
-Best Score: ```NA```
+* Action Space: ``` 0: Noop, 1: Up, 2: Down ```
+* Agent Observation : ```Agent Coordinate + Ball location ( head and tail)```
+* Best Score: ```NA```
 
 
 <p align="center">
