@@ -130,5 +130,6 @@ Save video of every episode:
 
 Save video of every _10th_ episode
 ```python
->>> env = Monitor(env, directory='recordings',video_callable=lambda episode_id: episode_id%10==0)
+>>> env = Monitor(env, directory='recordings',
+...               video_callable=lambda episode_id: episode_id%10==0)
 ```
