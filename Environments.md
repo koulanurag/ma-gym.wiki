@@ -144,7 +144,7 @@ another 5 points for dropping off the item at the drop point near the starting p
 is available to either player again. It is optimal for the agents to cycle such that when one player
 reaches the pickup point the other returns to base, to be ready to pick up again.
 
-Best Score: ```NA```
+* Best Score: ```NA```
 
 ***
 
