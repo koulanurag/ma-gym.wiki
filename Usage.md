@@ -23,18 +23,14 @@ _How many agents does this environment has?_
 >>> 2
 ```
 
-We get a list of action_space of each agent.
+_What's the action space of each agent?_
 
 
 ```python
 >>> env.action_space
 >>> [Discrete(5), Discrete(5)]
 ```
-
-
-
-Following samples an action for each agent ( much like open-ai gym)
-
+_How do we sample action for each agent? ( much like open-ai gym)_
 
 ```python
 >>> env.action_space.sample()
@@ -46,38 +42,33 @@ Following samples an action for each agent ( much like open-ai gym)
 >>> [[0.3333333333333333, 0.2857142857142857],[0.3333333333333333, 0.8571428571428571]]
 ```
 
-Let's step into the environment with a random action
-
+_Let's step into the environment with a random action_
 
 ```python
 >>> obs_n, reward_n, done_n, info = env.step(env.action_space.sample())
 ```
 
-
+_Upon step, we get a list of local observation for each agent_
 ```python
 >>> obs_n
 >>> [[0.6666666666666666, 0.2857142857142857], [0.3333333333333333, 1.0]]
 ```
 
 
-
-
+_Upon step, We get reward for each agent_
 ```python
 >>> reward_n
 >>> [-0.1, -0.1]
 
 ```
 
-
-
-An episode is considered to be done when all agents die.
-
+_Also, An episode is considered to be done when all agents die._
 
 ```python
 >>> episode_terminate = all(done_n)
 ```
 
-Also, team reward is simply sum of all local rewards
+_And, team reward is simply sum of all local rewards_
 
 
 ```python
@@ -92,7 +83,7 @@ import gym
 
 gym.envs.register(
     id='MySwitch2-v0',
-    entry_point='gym.envs.classic_control:MountainCarEnv',
+    entry_point='ma_gym.envs.switch:Switch',
     kwargs={'n_agents': 2, 'full_observable': False, 'step_cost': -0.2} 
     # It has a step cost of -0.2 now
 )
