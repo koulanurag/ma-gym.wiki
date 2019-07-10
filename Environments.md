@@ -1,22 +1,23 @@
 ### Checkers
 The map contains apples and lemons. The first player (red) is very sensitive and scores 5 for the team for an apple (green square) and −5 for a lemon (yellow square). The second (blue), less sensitive player scores 1 for the team for an apple and −1 for a lemon. There is a wall of lemons between the players and the apples. Apples and lemons disappear when collected, and the environment resets when all apples are eaten. It is important that the sensitive agent eats the apples while the less sensitive agent should leave them to its team mate but clear the way by eating obstructing lemons.
 
-Reference Paper : [Value-Decomposition Networks For Cooperative Multi-Agent Learning ( Section 4.2)](https://arxiv.org/abs/1706.05296)
+* Reference Paper : [Value-Decomposition Networks For Cooperative Multi-Agent Learning ( Section 4.2)](https://arxiv.org/abs/1706.05296)
+* Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
+* Agent Observation : ```Agent Coordinate + 3x3 mask around the agent +  Steps in env. ```
+* Best Score: ```NA```
 
-Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
-
-Agent Observation : ```Agent Coordinate + 3x3 mask around the agent +  Steps in env. ```
-
-Best Score: ```NA```
-
-Versions:
+`Versions`:
 
 |Name|Description|
 |:----|:-----------|
 |Checkers-v0| Each agent receives only it's local observation|
 |Checkers-v1| Each agent receives local observation all other agents|
 
-![Checkers](https://github.com/koulanurag/ma-gym/blob/master/static/gif/Checkers-v0.gif)
+<p align="center">
+<img src="https://github.com/koulanurag/ma-gym/blob/master/static/gif/Checkers-v0.gif"/>
+</p>
+
+
 
 
 ***
