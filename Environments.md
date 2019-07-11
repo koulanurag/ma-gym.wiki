@@ -9,7 +9,7 @@ The map contains apples and lemons. The first player (red) is very sensitive and
 `Versions`:
 
 |Name|Description|
-|:----|:-----------|
+|:-------|:-----------|
 |Checkers-v0| Each agent receives only it's local observation|
 |Checkers-v1| Each agent receives local observation all other agents|
 
@@ -72,7 +72,7 @@ We test with two different grid worlds:
 2. PredatorPrey7x7: a 7 × 7 grid world with four predators and two prey
 
 |Name|Description|
-|:----|:-----------|
+|:---------|:-----------|
 |PredatorPrey5x5-v0| Each agent get's it's own local observation|
 |PredatorPrey5x5-v1| Each agent get's local observation of every other agent|
 |PredatorPrey5x5-v2| Each agent get's it's own local observation and the prey doesn't move after being randomly initialized|
