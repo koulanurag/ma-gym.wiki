@@ -13,7 +13,7 @@ We have registered all the new multi agent environments
 
 
 ```python
->>> env = gym.make('Switch-v0')
+>>> env = gym.make('Switch2-v0')
 ```
 
 _How many agents does this environment has?_
