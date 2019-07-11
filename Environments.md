@@ -56,30 +56,27 @@ Similar variants are available for ```Switch4```
 ***
 
 ## PredatorPrey
-Predator-prey involves a grid world, in which multiple predators attempt to capture randomly
-moving prey. Agents have a 5 × 5 view and select one of five actions ∈ {Left, Right, Up, Down, Stop} at each time step.
-Prey move according to selecting a uniformly random action at each time step. We define the “catching” of a prey as when
-the prey is within the cardinal direction of at least one predator. Each agent’s observation includes its own coordinates, agent
-ID, and the coordinates of the prey relative to itself, if observed. The agents can separate roles even if the parameters of the
-neural networks are shared by agent ID. We test with two different grid worlds: (i) a 5 × 5 grid world with two predators
-and one prey, and (ii) a 7 × 7 grid world with four predators and two prey. We modify the general predator-prey, such that a
-positive reward is given only if multiple predators catch a prey simultaneously, requiring a higher degree of cooperation. The
-predators get a team reward of 1 if two or more catch a prey at the same time, but they are given negative reward −P, if only
-one predator catches the prey as shown in Figure 7. We experimented with three varying P vales, where P = 0.5, 1.0, 1.5.
-The terminating condition of this task is when a prey is caught with more than one predator. The prey that has been caught is
-regenerated at random positions whenever the task terminates, and the game proceeds over fixed 100 steps.
+Predator-prey involves a grid world, in which multiple predators attempt to capture randomly slow moving prey.We define the “catching” of a prey as when the prey is within the cardinal direction of at-least one predator. 
 
+Unlike the general predator-prey, a positive reward is given only if multiple preys catch a prey simultaneously, requiring a higher degree of cooperation. The predators get a reward of 1 if two or more catch a prey at the same time, but they are given negative reward -P if only one predator catches the prey.We kept the value of P=0.5 (this could be modified by registering new variants of environment)
+The terminating condition of this task is when all preys are dead or for a max. of 100 steps in environment. A prey is considered to be dead if it's caught by more than on predator.
 
-Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
+* Agent Observation : ```Agent Coordinates + Agent ID + coordinates of the preys relative to itself in 5x5 view, if observed```
+* Agent Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
+* Best Score: ```NA```
 
-Best Score: ```NA```
+`Versions:`
+
+We test with two different grid worlds: 
+1. PredatorPrey5x5: a 5 × 5 grid world with two predators and one prey
+2. PredatorPrey7x7: a 7 × 7 grid world with four predators and two prey
 
 |Name|Description|
-|----|-----------|
-|PredatorPrey5x5-v0||
-|PredatorPrey5x5-v1||
-|PredatorPrey5x5-v2||
-|PredatorPrey5x5-v3||
+|:----|:-----------|
+|PredatorPrey5x5-v0| Each agent get's it's own local observation|
+|PredatorPrey5x5-v1| Each agent get's local observation of every other agent|
+|PredatorPrey5x5-v2| Each agent get's it's own local observation and the prey doesn't move after being randomly initialized|
+|PredatorPrey5x5-v3|Each agent get's local observation of every other agent and the prey doesn't move after being randomly initialized|
 
 Similar variants are available for ```PredatorPrey7x7```
 
