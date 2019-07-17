@@ -30,6 +30,15 @@ _What's the action space of each agent?_
 >>> env.action_space
 >>> [Discrete(5), Discrete(5)]
 ```
+
+_What do these actions mean?_
+```python
+>>> env.get_action_meanings() # action meaning of each agent
+[['DOWN', 'LEFT', 'UP', 'RIGHT', 'NOOP'], ['DOWN', 'LEFT', 'UP', 'RIGHT', 'NOOP']]
+>>> env.get_action_meanings(0) # action meaning of agent '0'
+['DOWN', 'LEFT', 'UP', 'RIGHT', 'NOOP']
+```
+
 _How do we sample action for each agent? ( much like open-ai gym)_
 
 ```python
