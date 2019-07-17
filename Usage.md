@@ -48,7 +48,7 @@ _How do we sample action for each agent? ( much like open-ai gym)_
 
 ```python
 >>> env.reset()
->>> [[0.3333333333333333, 0.2857142857142857],[0.3333333333333333, 0.8571428571428571]]
+>>> [[0.0, 0.17], [0.0, 0.83]
 ```
 
 _Let's step into the environment with a random action_
@@ -60,7 +60,7 @@ _Let's step into the environment with a random action_
 _Upon step, we get a list of local observation for each agent_
 ```python
 >>> obs_n
->>> [[0.6666666666666666, 0.2857142857142857], [0.3333333333333333, 1.0]]
+>>> [[0.0, 0.17], [0.0, 0.83]]
 ```
 
 
@@ -74,6 +74,8 @@ _Upon step, We get reward for each agent_
 _Also, An episode is considered to be done when all agents die._
 
 ```python
+>>> done_n
+>>> [False, False]
 >>> episode_terminate = all(done_n)
 ```
 
