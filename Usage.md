@@ -48,7 +48,7 @@ _How do we sample action for each agent? ( much like open-ai gym)_
 
 ```python
 >>> env.reset()
->>> [[0.0, 0.17], [0.0, 0.83]
+>>> [[0.0, 0.17], [0.0, 0.83]]
 ```
 
 _Let's step into the environment with a random action_
