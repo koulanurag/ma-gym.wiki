@@ -87,7 +87,6 @@ Similar variants are available for ```PredatorPrey7x7```
 
 ***
 
-
 ## Combat
 
 We simulate a simple battle involving two opposing teams in a 15×15 grid as shown in Fig. 2(middle).
@@ -118,6 +117,8 @@ Reference : [Learning Multiagent Communication with Backpropagation](https://pap
 <img src="https://github.com/koulanurag/ma-gym/blob/master/static/gif/Combat-v0.gif"/>
 </p>
 
+***
+
 ## PongDuel
 Two Player Pong game.
 
@@ -129,7 +130,6 @@ Two Player Pong game.
 <p align="center">
 <img src="https://github.com/koulanurag/ma-gym/blob/master/static/gif/PongDuel-v0.gif"/>
 </p>
-
 
 ***
 
@@ -151,6 +151,7 @@ Reference Paper: [A Game-Theoretic Model and Best-Response Learning Method for A
 <p align="center">
 <img src="https://github.com/koulanurag/ma-gym/blob/master/static/gif/Lumberjacks-v0.gif"/>
 </p>
+
 ***
 
 ### Fetch
