@@ -3,10 +3,12 @@
     * [Checkers](https://github.com/koulanurag/ma-gym/wiki/Environments#Checkers)
     * [Combat](https://github.com/koulanurag/ma-gym/wiki/Environments#Combat)
     * [Switch](https://github.com/koulanurag/ma-gym/wiki/Environments#Switch)
-    * [Fetch](https://github.com/koulanurag/ma-gym/wiki/Environments#Fetch)
     * [PredatorPrey](https://github.com/koulanurag/ma-gym/wiki/Environments#PredatorPrey)
     * [PongDuel](https://github.com/koulanurag/ma-gym/wiki/Environments#PongDuel)
+    * [Lumberjack](https://github.com/koulanurag/ma-gym/wiki/Environments#Lumberjack)
+    * [Fetch](https://github.com/koulanurag/ma-gym/wiki/Environments#Fetch)
     * [TrafficJunction](https://github.com/koulanurag/ma-gym/wiki/Environments#TrafficJunction)
+
 3. [Usage](https://github.com/koulanurag/ma-gym/wiki/Usage)
     * [Basics](https://github.com/koulanurag/ma-gym/wiki/Usage#Basics)
     * [Customizing an Env](https://github.com/koulanurag/ma-gym/wiki/Usage#customizing-an-environment)
