@@ -136,10 +136,10 @@ Two Player Pong game.
 ## Lumberjack
 Lumberjack is a grid world environment where agents are lumberjacks whose goal is to cut down all trees in the world. Each tree has assigned a strength which symbolizes how many lumberjacks are necessary to cut down the tree. The tree is cut down automatically as soon as the number of the agent (standing in a given cell with the tree) is same or higher to the tree strength. The environment ends as soon as all trees are cut down or the limit of the maximum step is reached.
 
-Action Space: `0: Noop, 1: Down, 2: Left, 3: Up, 4: Right`
-Agent Observation: `Agent ID + Agent Coordinate + Steps in env + Agent Surroundings`
-Best Score: `NA`
-Reference Paper: [A Game-Theoretic Model and Best-Response Learning Method for Ad Hoc Coordination in Multiagent Systems](https://arxiv.org/abs/1506.01170)
+* Action Space: `0: Noop, 1: Down, 2: Left, 3: Up, 4: Right`
+* Agent Observation: `Agent ID + Agent Coordinate + Steps in env + Agent Surroundings`
+* Best Score: `NA`
+* Reference Paper: [A Game-Theoretic Model and Best-Response Learning Method for Ad Hoc Coordination in Multiagent Systems](https://arxiv.org/abs/1506.01170)
 
 `versions`
 
