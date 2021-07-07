@@ -154,6 +154,48 @@ Lumberjack is a grid world environment where agents are lumberjacks whose goal i
 
 ***
 
+## TrafficJunction
+This consists of a 4-way junction on a 14 × 14 grid. At each time step, "new" cars enter the grid with probability `p_arrive` from each of the four directions. However, the total number of cars at any given time is limited to `Nmax`. 
+Each car occupies a single cell at any given time and is randomly assigned to one of three possible routes (keeping to the right-hand side of the road). At every time step, a car has two possible actions: gas which advances it by one cell on its route or brake to stay at its current location. A car will be removed once it reaches its destination at the edge of the grid.
+
+Two cars collide if their locations overlap. A collision incurs a reward `rcoll = −10`, but does not affect the simulation in any other way. To discourage a traffic jam, each car gets reward of `τ * r_time = −0.01τ` at every time step, where `τ` is the number time steps passed since the car arrived. Therefore, the total reward at time t is 
+<p align="center">
+<img src="https://latex.codecogs.com/gif.latex?r(t)&space;=&space;C^t&space;*&space;r_{coll}&space;&plus;&space;\sum_{i=1}^{N^t}&space;{\tau_i&space;*&space;r_{time}}" height="50"/> 
+</p>
+where C^t is the number of collisions occurring at time t and N^t is number of cars present. The simulation is terminated after 'max_steps(default:40)' steps and is classified as a failure if one or more collisions have occurred.
+
+Each car is represented by one-hot binary vector set {n, l, r}, that encodes its unique ID, current location and assigned route number respectively. Each agent controlling a car can only observe other cars in its vision range (a surrounding 3 × 3 neighborhood), though low level communication is allowed in "v1" version of the game. 
+
+The state vector s_j for each agent is thus a concatenation of all these vectors, having dimension (3^2) × (|n| + |l| + |r|).
+
+Reference: Learning Multi-agent Communication with Backpropagation
+Url: https://papers.nips.cc/paper/6398-learning-multiagent-communication-with-backpropagation.pdf
+
+`Versions:`
+| Name | Description |
+| -------- | --------------- |
+|TrafficJunction4-v0|Each agent get's it's own local observation|
+|TrafficJunction4-v1|Each agent get's local observation of every other agent|
+
+Same variants are available for 10 agents as `TrafficJunction10-v{0, 1}`
+
+<div align="center">
+<table>
+<tr>
+    <th>TrafficJunction4-v0 </th>
+    <th>TrafficJunction10-v0 </th>
+</tr>
+<tr>
+    <td><img src="https://github.com/koulanurag/ma-gym/blob/master/static/gif/TrafficJunction4-v0.gif"/></td>
+    <td><img src="https://github.com/koulanurag/ma-gym/blob/master/static/gif/TrafficJunction10-v0.gif"/></td>
+</tr>
+</table>
+
+</div>
+
+
+***
+
 ### Fetch
 The task tests if two agents can synchronize their behaviour, when picking up objects and
 returning them to a drop point. In the Fetch task both players start on the same side of the map
@@ -162,17 +204,6 @@ another 5 points for dropping off the item at the drop point near the starting p
 is available to either player again. It is optimal for the agents to cycle such that when one player
 reaches the pickup point the other returns to base, to be ready to pick up again.
 
-* Best Score: ```NA```
-
-***
-
-## TrafficJunction
-This consists of a 4-way junction on a 14 × 14 grid. At each time step, new cars enter the grid with probability `p_arrive` from each of the four directions. However, the total number of cars at any given time is limited to `Nmax = 10`. Each car occupies a single cell at any given time and is randomly assigned to one of three possible routes (keeping to the right-hand side of the road). At every time step, a car has two possible actions: gas which advances it by one cell on its route or brake to stay at its current location. A car will be removed once it reaches its destination at the edge of the grid.
-
-Two cars collide if their locations overlap. A collision incurs a reward `rcoll = −10`, but does not affect the simulation in any other way. To discourage a traffic jam, each car gets reward of `τrtime = −0.01τ` at every time step, where `τ` is the number time steps passed since the car arrived. Therefore, the total reward at time t is .
-Each car is represented by one-hot binary vector set {n, l, r}, that encodes its unique ID, current location and assigned route number respectively. Each agent controlling a car can only observe other cars in its vision range (a surrounding 3 × 3 neighborhood), but it can communicate to all other cars. The state vector s_j for each agent is thus a concatenation of all these vectors, having dimension 32 × |n| × |l| × |r|.
-
-* Reference : [Learning Multiagent Communication with Backpropagation](https://papers.nips.cc/paper/6398-learning-multiagent-communication-with-backpropagation.pdf)
 * Best Score: ```NA```
 
 ***
