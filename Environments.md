@@ -197,13 +197,13 @@ Same variants are available for 10 agents as `TrafficJunction10-v{0, 1}`
 ***
 
 ### Fetch
-The task tests if two agents can synchronize their behaviour, when picking up objects and
-returning them to a drop point. In the Fetch task both players start on the same side of the map
+The task tests if two agents can synchronize their behavior, when picking up objects and
+returning them to a drop point. In the Fetch task, both players start on the same side of the map
 and have pickup points on the opposite side. A player scores 3 points for the team for pick-up, and
 another 5 points for dropping off the item at the drop point near the starting position. Then the pickup
 is available to either player again. It is optimal for the agents to cycle such that when one player
 reaches the pickup point the other returns to base, to be ready to pick up again.
 
 * Best Score: ```NA```
-
+**Status: Not developed at the moment, If interested, please start by raising an issue and we can take it forward from there*
 ***
