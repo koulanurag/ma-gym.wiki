@@ -205,5 +205,5 @@ is available to either player again. It is optimal for the agents to cycle such 
 reaches the pickup point the other returns to base, to be ready to pick up again.
 
 * Best Score: ```NA```
-**Status: Not developed at the moment, If interested, please start by raising an issue and we can take it forward from there*
+* **Status**: _Not **developed** at the moment, If interested, please start by raising an issue and we can take it forward from there_
 ***
