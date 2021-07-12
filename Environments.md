@@ -12,6 +12,8 @@ The map contains apples and lemons. The first player (red) is very sensitive and
 |:-------|:-----------|
 |Checkers-v0| Each agent receives only it's local observation|
 |Checkers-v1| Each agent receives local observation all other agents|
+|Checkers-v3| Each agent receives only it's local observation `and normalized step count`|
+|Checkers-v4| Each agent receives local observation all other agents `and normalized step count`|
 
 <p align="center">
 <img src="https://github.com/koulanurag/ma-gym/blob/master/static/gif/Checkers-v0.gif"/>
@@ -35,6 +37,8 @@ The episode ends when both agents has reached their home state or for a maximum 
 |----|-----------|
 |Switch2-v0| Each agent receives only it's local position coordinates|
 |Switch2-v1| Each agent receives position coordinates of all other agents|
+|Switch2-v3| Each agent receives only it's local observation `and normalized step count`|
+|Switch2-v4| Each agent receives local observation all other agents `and normalized step count`|
 
 Similar variants are available for ```Switch4```
 
