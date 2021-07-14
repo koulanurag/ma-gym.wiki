@@ -1,5 +1,5 @@
 ### Checkers
-The map contains apples and lemons. The first player (red) is very sensitive and scores 5 for the team for an apple (green square) and −5 for a lemon (yellow square). The second (blue), less sensitive player scores 1 for the team for an apple and −1 for a lemon. There is a wall of lemons between the players and the apples. Apples and lemons disappear when collected, and the environment resets when all apples are eaten. It is important that the sensitive agent eats the apples while the less sensitive agent should leave them to its team mate but clear the way by eating obstructing lemons.
+The map contains apples and lemons. The first player (red) is very sensitive and scores 10 for the team for an apple (green square) and −10 for a lemon (yellow square). The second (blue), less sensitive player scores 1 for the team for an apple and −1 for a lemon. There is a wall of lemons between the players and the apples. Apples and lemons disappear when collected, and the environment resets when all apples are eaten. It is important that the sensitive agent eats the apples while the less sensitive agent should leave them to its teammate but clear the way by eating obstructing lemons.
 
 * Reference Paper : [Value-Decomposition Networks For Cooperative Multi-Agent Learning ( Section 4.2)](https://arxiv.org/abs/1706.05296)
 * Action Space: ``` 0: Down, 1: Left, 2: Up , 3: Right, 4: Noop```
@@ -77,10 +77,10 @@ We test with two different grid worlds:
 
 |Name|Description|
 |:---------|:------|
-|PredatorPrey5x5-v0| Each agent get's it's own local observation|
-|PredatorPrey5x5-v1| Each agent get's local observation of every other agent|
-|PredatorPrey5x5-v2| Each agent get's it's own local observation and the prey doesn't move after being randomly initialized|
-|PredatorPrey5x5-v3|Each agent get's local observation of every other agent and the prey doesn't move after being randomly initialized|
+|`PredatorPrey5x5-v0`| Each agent get's it's own local observation|
+|`PredatorPrey5x5-v1`| Each agent get's local observation of every other agent|
+|`PredatorPrey5x5-v2`| Each agent get's it's own local observation and the prey doesn't move after being randomly initialized|
+|`PredatorPrey5x5-v3`| Each agent get's local observation of every other agent and the prey doesn't move after being randomly initialized|
 
 Similar variants are available for ```PredatorPrey7x7```
 
